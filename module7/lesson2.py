@@ -20,3 +20,46 @@
 #
 # products = ["Молоко", "Хліб", "Яйця", "Сир"]
 # show_list(products, "Вміст кошика")
+
+# Завдання 2
+# Напишіть функцію, яка повертає список тих імен, які
+# починаються на певну літеру
+# Параметри:
+# ● list – список всіх імен
+# ● str – літера, може бути малою
+# Результат: list – список імен, які починаються на
+# потрібну літеру
+# Виправіть помилку в коді
+
+# def find_names(names, letter):
+#     correct_names = []
+#
+#     for name in names:
+#         if name[0] == letter:
+#             correct_names.append(name)
+#
+#     return correct_names
+#
+#
+# names = ["Анна", "Андрій", "Олег", "Олександр", "Марія", "Артем"]
+# filtered_names = find_names(names, "А")
+#
+# print(filtered_names)
+
+# ззавдання 3
+# Напишіть функцію яка видаляє певний елемент зі
+# списку.
+# Параметри:
+# ● list – список елементів
+# ● str – елемент для видалення
+# Функція нічого не повертає, список повинен
+# змінитися за межами функції
+
+# def delete_item(items, element):
+#     if element in items:
+#         items.remove(element)
+#
+# products = ["молоко", "хліб", "яйця", "сир"]
+# delete_item(products, "хліб")
+#
+# print(products)
