@@ -36,3 +36,27 @@
 #         return True
 #     else:
 #         return False
+#
+# if __name__ == "__main__":
+#     name = input("Введіть назву функції: ")
+#     text = input("Введіть рядок: ")
+#
+#     if name == "remove_punctuation":
+#         print(remove_punctuation(text))
+#
+#     elif name == "count_vowels":
+#         print(count_vowels(text))
+#
+#     elif name == "is_palindrome":
+#         print(is_palindrome(text))
+#
+#     else:
+#         print("Невідома функція")
+
+# Завдання 2
+# Використовуючи модуль з попереднього завдання, в
+# новому файлі напишіть таку функцію
+# Параметри: str – текст від користувача
+# Функція повинна видалити всі знаки пунктуації,
+# вивести на екран кількість голосних літер та чи є текст
+# паліндромом
