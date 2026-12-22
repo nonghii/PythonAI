@@ -37,6 +37,7 @@
 #     else:
 #         return False
 #
+#
 # if __name__ == "__main__":
 #     name = input("Введіть назву функції: ")
 #     text = input("Введіть рядок: ")
@@ -60,3 +61,17 @@
 # Функція повинна видалити всі знаки пунктуації,
 # вивести на екран кількість голосних літер та чи є текст
 # паліндромом
+
+# import string_utils
+#
+#
+# def check_text(text):
+#     text = string_utils.remove_punctuation(text)
+#
+#     print("текст без знаків пунктуації:", text)
+#     print("кількість голосних:", string_utils.count_vowels(text))
+#     print("чи є паліндромом:", string_utils.is_palindrome(text))
+#
+#
+# text = input("введіть текст: ")
+# check_text(text)
